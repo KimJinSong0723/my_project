@@ -1,0 +1,7 @@
+This is lubuntu course.
+I am Kim Jin Song.
+Today 12.20.2026.
+
+const KJS=()=>{
+	var i=1;
+	}
