@@ -10,7 +10,7 @@ This is lubuntu course.
 #### 12
 ##### 1
 
-[REACT](https://www.reactjs.org)
+[React.js](https://www.reactjs.org)
 
 > 123
 >> 1234
