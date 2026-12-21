@@ -1,10 +1,5 @@
 This is lubuntu course.
-I am Kim Jin Song.
-Today 12.20.2026.
 
-const KJS=()=>{
-	var i=1;
-	}
 - [x] 12345
 - [ ] 123
 - [ ] 123
@@ -20,3 +15,7 @@ const KJS=()=>{
 > 123
 >> 1234
 >>> 12345
+
+:smile:
+:laughing:
+:blush:
